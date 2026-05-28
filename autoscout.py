@@ -1,3 +1,4 @@
+# Головна версія коду з main
 import tkinter as tk
 from tkinter import messagebox
 
