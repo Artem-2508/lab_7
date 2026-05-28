@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import messagebox
-
+# AutoScout Diagnostic Engine v2.0
 # =======================================================
 # БЛОК ДЛЯ СКРІНШОТУ №2 (ПАТЕРН СТРАТЕГІЯ - STRATEGY)
 # =======================================================
