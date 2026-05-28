@@ -1,4 +1,4 @@
-# Головна версія коду з main
+# Нова фішка діагностики
 import tkinter as tk
 from tkinter import messagebox
 
