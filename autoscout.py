@@ -1,3 +1,4 @@
+# Нова фішка діагностики
 import tkinter as tk
 from tkinter import messagebox
 # AutoScout Diagnostic Engine v2.0
